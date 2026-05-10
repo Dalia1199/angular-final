@@ -1,0 +1,31 @@
+<div class="article-card">
+  <div class="card-body">
+    <div class="card-meta">
+      <div class="author-avatar">{{ article.authorName.charAt(0).toUpperCase() }}</div>
+      <div class="meta-info">
+        <span class="author-name">{{ article.authorName }}</span>
+        <span class="date"><i class="fa-regular fa-clock"></i> {{ article.createdAt | date:'MMM d, yyyy' }}</span>
+      </div>
+      <div class="owner-actions" *ngIf="isOwner">
+        <button class="action-btn edit-btn" (click)="onEdit()" title="Edit article">
+          <i class="fa-solid fa-pen"></i>
+        </button>
+        <button class="action-btn delete-btn" (click)="onDelete()" [disabled]="deleting" title="Delete article">
+          <i class="fa-solid fa-trash" *ngIf="!deleting"></i>
+          <i class="fa-solid fa-spinner fa-spin" *ngIf="deleting"></i>
+        </button>
+      </div>
+    </div>
+
+    <h2 class="card-title">{{ article.title }}</h2>
+    <p class="card-excerpt">{{ article.content | slice:0:220 }}{{ article.content.length > 220 ? '...' : '' }}</p>
+
+    <div class="card-footer">
+      <span class="read-time">
+        <i class="fa-solid fa-book-open"></i>
+        {{ getReadTime(article.content) }} min read
+      </span>
+      <span class="read-more">Read more <i class="fa-solid fa-arrow-right"></i></span>
+    </div>
+  </div>
+</div>

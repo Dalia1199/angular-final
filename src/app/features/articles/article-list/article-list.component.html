@@ -1,0 +1,41 @@
+<div class="container">
+  <div class="page-hero">
+    <div class="hero-text">
+      <h1>Explore Articles</h1>
+      <p>Discover stories, ideas, and expertise from writers around the world.</p>
+    </div>
+    <a routerLink="/editor" class="btn btn-primary" *ngIf="isLoggedIn">
+      <i class="fa-solid fa-pen-nib"></i> Write Article
+    </a>
+  </div>
+
+  <app-loading *ngIf="loading" message="Loading articles..."></app-loading>
+
+  <app-error-message [message]="error"></app-error-message>
+
+  <div class="empty-state" *ngIf="!loading && !error && articles.length === 0">
+    <i class="fa-regular fa-folder-open empty-icon"></i>
+    <h3>No articles yet</h3>
+    <p>Be the first to share something amazing!</p>
+    <a routerLink="/login" class="btn btn-primary" *ngIf="!isLoggedIn">
+      <i class="fa-solid fa-right-to-bracket"></i> Login to write
+    </a>
+    <a routerLink="/editor" class="btn btn-primary" *ngIf="isLoggedIn">
+      <i class="fa-solid fa-pen-nib"></i> Write first article
+    </a>
+  </div>
+
+  <div class="articles-grid" *ngIf="!loading && !error && articles.length > 0">
+    <app-article-card
+      *ngFor="let article of articles"
+      [article]="article"
+      (edit)="onEdit($event)"
+      (delete)="onDelete($event)"
+    ></app-article-card>
+  </div>
+
+  <div class="stats-bar" *ngIf="!loading && !error && articles.length > 0">
+    <i class="fa-solid fa-layer-group"></i>
+    {{ articles.length }} article{{ articles.length !== 1 ? 's' : '' }} published
+  </div>
+</div>

@@ -1,0 +1,67 @@
+<div class="container">
+  <div class="editor-wrap">
+    <div class="page-header">
+      <h1>{{ isEditMode ? 'Edit Article' : 'New Article' }}</h1>
+      <a routerLink="/articles" class="back-link">
+        <i class="fa-solid fa-arrow-left"></i> Back to articles
+      </a>
+    </div>
+
+    <app-loading *ngIf="loadingArticle" message="Loading article..."></app-loading>
+
+    <app-error-message [message]="errorMessage"></app-error-message>
+
+    <div class="warning-banner" *ngIf="notOwner">
+      <i class="fa-solid fa-triangle-exclamation"></i>
+      You can only edit your own articles.
+      <a routerLink="/articles">Go back</a>
+    </div>
+
+    <div class="card" *ngIf="!loadingArticle && !notOwner">
+      <form [formGroup]="editorForm" (ngSubmit)="onSubmit()">
+        <div class="form-group">
+          <label>Article Title</label>
+          <input
+            type="text"
+            class="form-control"
+            [class.is-invalid]="isInvalid('title')"
+            formControlName="title"
+            placeholder="Write a captivating title..."
+          />
+          <div class="error-text" *ngIf="isInvalid('title')">
+            <span *ngIf="editorForm.get('title')?.errors?.['required']">Title is required</span>
+            <span *ngIf="editorForm.get('title')?.errors?.['minlength']">Title must be at least 5 characters</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Content</label>
+          <textarea
+            class="form-control"
+            [class.is-invalid]="isInvalid('content')"
+            formControlName="content"
+            placeholder="Share your ideas, stories, and knowledge..."
+            rows="14"
+          ></textarea>
+          <div class="error-text" *ngIf="isInvalid('content')">
+            <span *ngIf="editorForm.get('content')?.errors?.['required']">Content is required</span>
+            <span *ngIf="editorForm.get('content')?.errors?.['minlength']">Content must be at least 20 characters</span>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" [disabled]="loading">
+            <i class="fa-solid fa-paper-plane" *ngIf="!loading"></i>
+            <i class="fa-solid fa-spinner fa-spin" *ngIf="loading"></i>
+            {{ loading ? 'Saving...' : (isEditMode ? 'Update Article' : 'Publish Article') }}
+          </button>
+          <a routerLink="/articles" class="btn btn-ghost">Cancel</a>
+        </div>
+      </form>
+    </div>
+
+    <div class="success-banner" *ngIf="successMessage">
+      <i class="fa-solid fa-circle-check"></i> {{ successMessage }}
+    </div>
+  </div>
+</div>

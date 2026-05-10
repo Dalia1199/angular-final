@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "USER",
+      "email": "USERNAME@example.com",
+      "password": "password123456"
+    },
+    {
+      "username": "DALIA",
+      "email": "DALIA@gmail.com",
+      "password": "DALIA2345565R67",
+      "id": "2"
+    }
+  ],
+  "articles": [
+    {
+      "id": "1",
+      "title": "The Art of Writing Clean Code That Others Can Actually Read",
+      "content": "Clean code is not just about making your program work — it's about making it readable, maintainable, and a joy to work with. Robert C. Martin famously said that the ratio of time spent reading code versus writing code is well over 10:1, which means writing readable code is one of the most impactful things a developer can do.\n\nThe first principle of clean code is giving your variables and functions meaningful names. A variable named 'd' tells you nothing, while 'daysSinceLastDeployment' tells you everything. Names should reveal intent, not hide it.\n\nSecond, functions should do one thing and do it well. If you find yourself using the word 'and' when describing what a function does, it's a strong signal that it needs to be split. Small, focused functions are easier to test, easier to understand, and easier to reuse.\n\nComments deserve special attention. Many developers write comments to explain what their code does — but if the code requires a lengthy explanation, that's usually a sign the code should be rewritten. Good code is self-documenting. Write comments to explain why, not what.\n\nFinally, embrace consistent formatting. Whether it's indentation style, bracket placement, or line length limits, consistency reduces the cognitive load of reading unfamiliar code. Use linters and formatters to enforce your team's conventions automatically.",
+      "authorId": "1",
+      "authorName": "AHMED",
+      "createdAt": "2026-05-08T08:00:00Z",
+      "updatedAt": "2026-05-08T08:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "Understanding Machine Learning: A Beginner's Honest Guide",
+      "content": "Machine learning has become one of the most talked-about topics in technology, but it's often wrapped in jargon that intimidates beginners. Let's cut through the noise.\n\nAt its core, machine learning is about teaching computers to learn from data instead of explicitly programming every rule. Instead of writing 'if the email contains this word, mark it as spam,' you show the algorithm thousands of spam and non-spam emails and let it figure out the pattern.\n\nThere are three main types of machine learning. Supervised learning is the most common — you give the model labeled examples (input + correct answer) and it learns to map inputs to outputs. Think spam detection, image classification, or house price prediction.\n\nUnsupervised learning works with unlabeled data, finding hidden patterns on its own. Customer segmentation and anomaly detection are classic use cases. The model groups similar things together without being told what to look for.\n\nReinforcement learning is inspired by how humans and animals learn through trial and error. An agent takes actions in an environment, receives rewards or penalties, and gradually learns a strategy that maximizes rewards. This is how AlphaGo learned to beat world champions at chess and Go.\n\nThe most important thing to know as a beginner: you don't need a PhD in mathematics to get started. Python libraries like scikit-learn, TensorFlow, and PyTorch have made powerful algorithms accessible to anyone willing to learn. Start with a real dataset, solve a real problem, and learn from there.",
+      "authorId": "1",
+      "authorName": "MOHAAMED",
+      "createdAt": "2026-05-07T10:30:00Z",
+      "updatedAt": "2026-05-07T10:30:00Z"
+    },
+    {
+      "id": "3",
+      "title": "Why Remote Work Changed Everything — And What We Learned",
+      "content": "When the world shifted to remote work almost overnight, most people expected it to be temporary. A few weeks, maybe a couple of months. Instead, it became a fundamental rethinking of where, when, and how work happens.\n\nThe first lesson was that proximity and productivity are not the same thing. Companies that had always assumed you needed to be in the office to be effective discovered that many of their employees were just as productive — sometimes more so — when working from home. Without the constant interruptions of an open office, many knowledge workers found they could do their best deep work.\n\nBut remote work also exposed the hidden costs of informal communication. The spontaneous conversations by the coffee machine, the quick questions you could ask someone sitting next to you, the energy of a great in-person brainstorming session — these things don't transfer easily to video calls. Companies had to become more intentional about communication, documentation, and team culture.\n\nThe talent implications were enormous. Suddenly, a company in London could hire the best engineer in Cairo. Geographic constraints on hiring collapsed. This was good for workers in regions previously cut off from high-paying tech jobs, and it forced companies to think globally about their talent strategy.\n\nWhat we've landed on is not fully remote or fully in-office — it's a hybrid model that's still being negotiated. The organizations that will win are those that stop trying to replicate the pre-pandemic office and start designing work deliberately for the world they're actually in.",
+      "authorId": "2",
+      "authorName": "SAAD",
+      "createdAt": "2026-05-06T14:00:00Z",
+      "updatedAt": "2026-05-06T14:00:00Z"
+    },
+    {
+      "id": "4",
+      "title": "Angular vs React in 2026: Choosing the Right Framework for Your Project",
+      "content": "The Angular vs React debate has been going on for years, and in 2026 it's more nuanced than ever. Both are mature, battle-tested, and backed by major corporations. Choosing between them comes down to your project needs, team expertise, and long-term vision.\n\nAngular is a complete, opinionated framework from Google. It comes with everything built in: routing, forms, HTTP client, dependency injection, and more. This makes onboarding predictable — there's a 'right way' to do most things. TypeScript is first-class, not optional. Angular is particularly strong for large enterprise applications where consistency and structure matter more than flexibility.\n\nReact, maintained by Meta, is a focused UI library that gives you maximum flexibility. You pick your own routing (React Router), state management (Redux, Zustand, or Context), and data fetching strategy. This flexibility is both React's greatest strength and its biggest challenge — it requires more decision-making and strong conventions to keep large codebases from becoming chaotic.\n\nIn terms of performance, both frameworks are excellent when used properly. Angular's change detection and React's virtual DOM approach have both matured significantly. In most real-world applications, the performance difference is negligible compared to the impact of your architecture decisions.\n\nMy recommendation: choose Angular if you're building a large, long-lived enterprise application with a team that will grow over time. Choose React if you want more flexibility, a larger ecosystem of third-party libraries, or if you're building a startup where iteration speed matters most. Both are excellent choices — the worst decision is switching frameworks mid-project because you picked the 'wrong' one.",
+      "authorId": "2",
+      "authorName": "WALED",
+      "createdAt": "2026-05-05T09:00:00Z",
+      "updatedAt": "2026-05-05T09:00:00Z"
+    },
+    {
+      "id": "5",
+      "title": "The Psychology of Procrastination: Why We Do It and How to Stop",
+      "content": "Procrastination is one of the most universal human experiences, yet it remains deeply misunderstood. Most advice treats it as a time management problem — but research shows it's fundamentally an emotional regulation problem.\n\nWhen we procrastinate, we're not avoiding the task itself. We're avoiding the negative emotions we associate with it: anxiety about failure, boredom, self-doubt, resentment. In the short term, avoidance works perfectly — it makes us feel better immediately. The trouble is the long-term cost: missed deadlines, lower quality work, and a growing sense of guilt that actually makes the task feel even more aversive.\n\nThis explains why clever productivity systems often fail. You can build the perfect task manager, but if you don't address the underlying emotions, you'll find yourself organizing your task list instead of doing the tasks on it.\n\nSo what actually helps? Research points to self-compassion as one of the most powerful antidotes. When we're less judgmental about our procrastination, we break the shame-avoidance cycle that perpetuates it. Ironically, being kinder to yourself when you procrastinate makes you less likely to procrastinate in the future.\n\nImplementation intentions also work: instead of 'I will work on this project,' try 'I will work on this project at 9am at my desk for 30 minutes.' Specificity dramatically increases follow-through.\n\nFinally, make starting easier than not starting. Break tasks down until the first step feels trivially small. You don't have to write the whole essay — you just have to open the document. More often than not, starting is the hardest part.",
+      "authorId": "1",
+      "authorName": "GAMAL",
+      "createdAt": "2026-05-04T11:00:00Z",
+      "updatedAt": "2026-05-04T11:00:00Z"
+    },
+    {
+      "id": "6",
+      "title": "Building Accessible Web Apps: More Than Just Alt Text",
+      "content": "Web accessibility is often treated as an afterthought — a checklist of WCAG requirements to satisfy before launch. But accessibility, done right, is about designing for the full spectrum of human experience. And it makes your product better for everyone.\n\nLet's start with a misconception: accessibility is not just for people with disabilities. Captions benefit people in noisy environments. High color contrast helps people in bright sunlight. Keyboard navigation helps power users who prefer not to use a mouse. Accessible design is inclusive design.\n\nThe four core principles of WCAG — Perceivable, Operable, Understandable, and Robust — provide a useful framework. Perceivable means users can access content in multiple ways: visual, auditory, tactile. This goes beyond alt text; it includes captions for video, transcripts for audio, and ensuring content doesn't rely on color alone to convey meaning.\n\nOperable means your interface works with keyboards, switch devices, and other assistive technologies. Test your app by unplugging your mouse. Can you navigate everything? Are focus indicators visible? Can you activate every interactive element?\n\nUnderstandable means clear language, predictable behavior, and helpful error messages. If a form field requires a specific format, tell users before they submit, not after. Error messages should explain what went wrong and how to fix it.\n\nRobust means your code is valid and works with current and future assistive technologies. Use semantic HTML. A button that looks like a button should be a button element, not a styled div. Screen readers depend on semantic meaning to describe interfaces to users.\n\nAccessibility testing tools like axe, Lighthouse, and screen readers like NVDA and VoiceOver are your friends. Build accessibility into your process from the start — retrofitting it is always harder and more expensive.",
+      "authorId": "1",
+      "authorName": "FARID",
+      "createdAt": "2026-05-03T16:00:00Z",
+      "updatedAt": "2026-05-03T16:00:00Z"
+    }
+  ]
+}
